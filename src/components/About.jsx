@@ -22,7 +22,7 @@ export default function About() {
               <img
                 src="/photo.jpg"
                 alt="David Bertomeu"
-                className="w-full aspect-square object-cover grayscale contrast-125"
+                className="w-full aspect-square object-cover"
               />
             </figure>
 
