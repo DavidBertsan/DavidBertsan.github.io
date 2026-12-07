@@ -20,7 +20,7 @@ export default function About() {
           <div className="reveal reveal-delay-3">
             <figure className="frame p-3 mb-8 w-40">
               <img
-                src="https://github.com/DavidBertsan.png"
+                src="/photo.jpg"
                 alt="David Bertomeu"
                 className="w-full aspect-square object-cover grayscale contrast-125"
               />
